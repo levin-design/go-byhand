@@ -141,6 +141,8 @@ func slowOperationWithTimeout(ctx context.Context) (Result, error) {
 
 ### 4. `WithValue(parent, key, val)`
 
+context.WithValue 的主要用途是：在单个请求的生命周期内，跨 API 边界和多个协程传递请求作用域的元数据。它不用于传递函数的可选参数或业务逻辑数据。
+
 ```go
 ctx = context.WithValue(ctx, userKey, u)
 ```
