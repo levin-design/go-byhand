@@ -97,12 +97,14 @@ func main() {
 	// 7. 综合：超时与手动取消竞争，谁先谁定 cause
 	// ------------------------------------------------------------
 	section("7. 超时 vs 手动取消竞争")
+	// 自动触发
 	ctx7, cancel7 := context.WithTimeoutCause(context.Background(), 100*time.Millisecond, errTimeoutBiz)
 	defer cancel7()
 
 	go func() {
-		time.Sleep(200 * time.Millisecond)
-		cancel7() // 手动先取消
+		time.Sleep(100 * time.Millisecond)
+		// 手动触发
+		cancel7()
 	}()
 
 	<-ctx7.Done()

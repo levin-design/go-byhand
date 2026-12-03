@@ -22,8 +22,8 @@ ai的出现，让我不必再手动进行编码，我一开始也这样认为，
 - [x] `errors`：错误创建、包装、判断（`errors.Is` / `errors.As`）。
 - [x] `strings` & `strconv` & `bytes`：字符串处理、基础类型与字符串互转、字节切片操作。
 - [x] `slices` & `maps` & `cmp`：现代 Go 泛型集合与比较工具包，大幅简化切片/Map 常见操作与排序比较。
-- [ ] `context`：超时控制、取消信号传播、请求级上下文值传递。
-- [ ] `sync` & `sync/atomic`：互斥锁（`Mutex`/`RWMutex`）、`WaitGroup`、`Once` 与原子操作。
+- [x] `context`：超时控制、取消信号传播、请求级上下文值传递。
+- [x] `sync` & `sync/atomic`：互斥锁（`Mutex`/`RWMutex`）、`WaitGroup`、`Once` 与原子操作。
 - [ ] `time`：时间格式化/解析、时长计算、`Timer`/`Ticker`。
 - [ ] `io` & `io/fs` & `bufio` & `os` & `path/filepath`：流式 I/O 核心接口、缓冲读写、文件与系统路径操作。
 - [ ] `encoding/json`：JSON 序列化与反序列化（注意新版本 `encoding/json/v2` 与 `encoding/json/jsontext` 的演进）。
