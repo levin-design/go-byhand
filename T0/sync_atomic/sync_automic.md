@@ -139,11 +139,11 @@ type Server struct {
 
 func (s *Server) Shutdown() {
     s.shutdown.Store(true)
-    s.wg.Wait()
+    s.wg.Wait() // 阻塞直到计数器归零
 }
 
 func (s *Server) worker() {
-    defer s.wg.Done()
+    defer s.wg.Done() // 计数器减1
     for !s.shutdown.Load() {
         doWork()
     }
